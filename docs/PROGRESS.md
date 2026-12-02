@@ -1,6 +1,6 @@
 # Progress tracker (the agent updates this file; the human can read it)
 
-Last updated: 2026-11-xx. main is at the latest local commit and is 2 commits ahead of origin/main until pushed. Phases 0 to 5 done; Phase 6 deliverables present, exit criteria pending owner check (Pages run, live URL). Next: owner checks, then FREEZE (R8).
+Last updated: 2026-12-02. main is at the latest local commit and is 2 commits ahead of origin/main until pushed. Phases 0 to 5 done; Phase 6 deliverables present, exit criteria pending owner check (Pages run, live URL). Next: owner checks, then FREEZE (R8).
 
 ## Phases
 - [x] Phase 0: scaffold (repo checks, backend, frontend, CI, README stub)
@@ -14,7 +14,7 @@ Last updated: 2026-11-xx. main is at the latest local commit and is 2 commits ah
 - [ ] Phase 6: CI, deploy, README, architecture, threat model (deliverables present; exit criteria pending owner check)
 - [ ] Phase 7: submission assets (video, write-up, blog, social, Devpost form)
   - Spec 5 and 6 journal rows: pending JOURNAL run and owner check.
-- [ ] FREEZE declared (target Dec 1)
+- [x] FREEZE declared (target Dec 1) (declared 2026-12-02)
 - [ ] Submitted (target Dec 3)
 
 ## Current spec tasks
@@ -42,6 +42,7 @@ Spec 1 (permit-identity): [x] 1 T1.1 Permit | [x] 2 T1.2 narrowed_by | [x] 3 T1.
 - 2026-11-xx (owner approved, Spec 6, 6.4.10): the history merge rule never produces consecutive user turns.
 - 2026-11-xx (owner approved, Spec 6, 6.6.9): the real Gemini client blocks redirects.
 - 2026-11-xx (owner approved, Spec 6): the real client uses stdlib urllib only, inside build_gemini_client; no new dependency.
+- 2026-12-02: feature freeze declared. From now on only bug fixes, documentation and submission assets are allowed. No new features, no new specs, no changes to the replay format, CONTRACTS.md or the UI behaviour.
 
 ## Known issues
 - Spec 5: the compare view's live region does not announce Playing, Paused or End of replay (single mode does). Gap against design section 15, not a failed requirement.
