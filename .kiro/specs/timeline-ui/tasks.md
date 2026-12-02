@@ -18,7 +18,7 @@ Build the static React + TypeScript timeline UI in `frontend/` in one group. The
 
 ## Tasks
 
-- [ ] 1. Colour rules and styling foundation (styling base for T5.3 to T5.7)
+- [x] 1. Colour rules and styling foundation (styling base for T5.3 to T5.7)
   - [x] 1.1 Create test scaffolding and the vitest include glob
     - No red step: this task creates scaffolding only (no new test file). Pre-check before any file is created: owner runs `npm --prefix frontend run build` to record a build baseline (the test baseline is already recorded: 1 file, 1 test).
     - Create `frontend/src/test-types/node-fs.d.ts` declaring only `node:fs` with `readFileSync(path: URL, encoding: 'utf8'): string` and `readdirSync(path: URL): string[]`. No app module imports it.

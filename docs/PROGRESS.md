@@ -1,18 +1,19 @@
 # Progress tracker (the agent updates this file; the human can read it)
 
-Last updated: 2026-11-xx. Phase 0 and Specs 1 to 6 done. Spec 6 merged to main as 623f1e2, tagged spec-06-done, pushed to origin with its tag (main at d80db8d). Next: Phase 6.
+Last updated: 2026-11-xx. main is at the latest local commit and is 2 commits ahead of origin/main until pushed. Phases 0 to 5 done; Phase 6 deliverables present, exit criteria pending owner check (Pages run, live URL). Next: owner checks, then FREEZE (R8).
 
 ## Phases
 - [x] Phase 0: scaffold (repo checks, backend, frontend, CI, README stub)
-- [x] Hooks created (docs/HOOKS.md): property-guard, invariant-review, fact-guard, spec-sync, journal (not yet committed)
+- [x] Hooks created (docs/HOOKS.md): property-guard, invariant-review, fact-guard, spec-sync, journal (committed)
 - [x] Spec 1: permit + identity            folder: .kiro/specs/permit-identity  branch: spec/01-permit-identity (all 6 tasks done, 49 tests green, ruff clean; merged to main with --no-ff, tagged spec-01-done, pushed with its tag)
 - [x] Spec 2: tools + places + admission   folder: .kiro/specs/tools-places-admission  branch: spec/02-tools-places-admission (all 4 tasks done, 89 tests green (49 baseline + 40), ruff clean; merged to main with --no-ff, tagged spec-02-done, pushed with its tag)
 - [x] Spec 3: engine + metering + kill + audit  folder: .kiro/specs/engine-audit  branch: spec/03-engine-audit (all 14 tasks done, Groups A and B, 210 tests green = 89 baseline + 121, ruff clean; merged to main with --no-ff, tagged spec-03-done, pushed with its tag)
 - [x] Spec 4: scenario + drivers + replays + CLI  folder: .kiro/specs/scenario-drivers-replays  branch: spec/04-scenario-drivers-replays  (MILESTONE M1) (merged to main as 17288b8, tag spec-04-done, 329 tests pass on main against baseline 210; M1 recorded over the enforced and unenforced replays, the forged replay is optional and also recorded; pushed to origin with spec-04-done and m1-core; the LLM mapping has not been run against the live service)
 - [x] Spec 5: timeline UI                  folder: .kiro/specs/timeline-ui  branch: spec/05-timeline-ui (all 13 tasks done plus two owner-approved FIXes; frontend vitest baseline 1, final suite owner-reported green with 201 tests expected in 18 files; build green; merged to main with --no-ff as ac3c325, tagged spec-05-done; owner did the manual browser check)
 - [x] Spec 6 (add-on): Gemini live driver  folder: .kiro/specs/gemini-driver  branch: spec/06-gemini-driver (all tasks done, 441 tests green on main (329 baseline + 112), ruff clean; merged to main with --no-ff as 623f1e2, tagged spec-06-done, pushed with its tag; CONTRACTS sections 9 and 10 amended by the owner in f597ae2; one live check passed, see Known issues)
-- [ ] Phase 6: CI, deploy, README, architecture, threat model
+- [ ] Phase 6: CI, deploy, README, architecture, threat model (deliverables present; exit criteria pending owner check)
 - [ ] Phase 7: submission assets (video, write-up, blog, social, Devpost form)
+  - Spec 5 and 6 journal rows: pending JOURNAL run and owner check.
 - [ ] FREEZE declared (target Dec 1)
 - [ ] Submitted (target Dec 3)
 

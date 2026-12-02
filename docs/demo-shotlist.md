@@ -26,7 +26,7 @@ How to read the pause points:
 - **On screen:** one slide with the verified facts below, word for word. No logos.
 - **Replay id:** none.
 - **Pause on:** none.
-- **Say:** "In 1994 General Magic's Telescript sent agents to places under permits, and the engine destroyed an agent the instant it broke a limit."
+- **Say:** "General Magic announced Telescript in 1994. The permit idea is ours to build on."
 - **Telescript facts allowed** (copied from `telescript-facts.md`, Verified):
   - Announced 1994 by General Magic.
   - Agents "go" to "places" under permits and authorities.
