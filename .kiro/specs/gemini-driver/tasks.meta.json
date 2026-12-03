@@ -1,0 +1,439 @@
+{
+  "pbtResults": {
+    "8.2 Write property test P6.7": {
+      "status": "not_run",
+      "lastRunTimestamp": 1795524387987
+    },
+    "9.3 Write property test P6.10": {
+      "status": "not_run",
+      "lastRunTimestamp": 1795526829274
+    }
+  },
+  "executionHistory": {
+    "1.1 Create the branch, record the baseline and write `backend/tests/unit/test_gemini_driver.py`": [
+      {
+        "executionId": "57039967-7d8f-430f-8b24-95c3040c26e8",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795193045196
+      },
+      {
+        "executionId": "1fdc2574-bc4c-440f-9e6c-108c04ae3aba",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454023524
+      }
+    ],
+    "1. Driver test scaffold (no implementation)": [
+      {
+        "executionId": "1fdc2574-bc4c-440f-9e6c-108c04ae3aba",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454023840
+      }
+    ],
+    "2.1 Write property test P6.1 in `backend/tests/properties/test_gemini_properties.py`": [
+      {
+        "executionId": "1fdc2574-bc4c-440f-9e6c-108c04ae3aba",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454030646
+      },
+      {
+        "executionId": "a6926c51-7f07-46b1-afe2-5bac0cb31e68",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454329816
+      }
+    ],
+    "2.2 Write property test P6.13 in the same file": [
+      {
+        "executionId": "a6926c51-7f07-46b1-afe2-5bac0cb31e68",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454336208
+      },
+      {
+        "executionId": "2354438b-f73b-413c-9caf-ea17da9f2c59",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454633092
+      }
+    ],
+    "2.3 Write property test P6.6 in the same file": [
+      {
+        "executionId": "2354438b-f73b-413c-9caf-ea17da9f2c59",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454639667
+      },
+      {
+        "executionId": "ffa878a2-efa9-4bda-868a-657b24ebf738",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454888755
+      }
+    ],
+    "2.4 Implement `GeminiDriver` construction and the request mapping in `backend/src/telepermit/drivers/llm.py`": [
+      {
+        "executionId": "ffa878a2-efa9-4bda-868a-657b24ebf738",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795454895654
+      },
+      {
+        "executionId": "9e7cacda-4494-4d68-ab8a-85639624f983",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455394233
+      }
+    ],
+    "2. Request mapping": [
+      {
+        "executionId": "9e7cacda-4494-4d68-ab8a-85639624f983",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455394568
+      }
+    ],
+    "3.1 Add response-mapping unit tests to `backend/tests/unit/test_gemini_driver.py`": [
+      {
+        "executionId": "9e7cacda-4494-4d68-ab8a-85639624f983",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455402089
+      },
+      {
+        "executionId": "c2aa240f-ab64-4c3a-9417-c8cfa91d6490",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455617518
+      }
+    ],
+    "3.2 Write property test P6.2": [
+      {
+        "executionId": "c2aa240f-ab64-4c3a-9417-c8cfa91d6490",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455624366
+      },
+      {
+        "executionId": "b7b78211-3f9f-44a1-a894-42e5098428e5",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455923643
+      }
+    ],
+    "3.3 Implement the response mapping in `drivers/llm.py`": [
+      {
+        "executionId": "b7b78211-3f9f-44a1-a894-42e5098428e5",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795455930957
+      },
+      {
+        "executionId": "a272b4ba-3634-439b-9612-62f1116eaa60",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795458570628
+      }
+    ],
+    "3. Response mapping": [
+      {
+        "executionId": "a272b4ba-3634-439b-9612-62f1116eaa60",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795458571045
+      }
+    ],
+    "4.1 Add history unit tests to `backend/tests/unit/test_gemini_driver.py`": [
+      {
+        "executionId": "a272b4ba-3634-439b-9612-62f1116eaa60",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795458578160
+      },
+      {
+        "executionId": "269bc6fe-2143-419d-80ae-f542a95de815",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795459007840
+      }
+    ],
+    "4.2 Write property test P6.3": [
+      {
+        "executionId": "269bc6fe-2143-419d-80ae-f542a95de815",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795459015042
+      },
+      {
+        "executionId": "56f10875-ec1f-486a-a284-f6d9cb519c96",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795460460261
+      }
+    ],
+    "4.3 Write property test P6.4": [
+      {
+        "executionId": "56f10875-ec1f-486a-a284-f6d9cb519c96",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795460467458
+      },
+      {
+        "executionId": "e35aa15a-3b62-45ea-9639-aa668f66386d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795461308010
+      }
+    ],
+    "4.4 Write property test P6.5": [
+      {
+        "executionId": "e35aa15a-3b62-45ea-9639-aa668f66386d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795461315392
+      },
+      {
+        "executionId": "22ab37ab-7dfe-47e4-baf3-a16215c6743d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508226999
+      }
+    ],
+    "4.5 Implement the History in `drivers/llm.py`": [
+      {
+        "executionId": "22ab37ab-7dfe-47e4-baf3-a16215c6743d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508235842
+      },
+      {
+        "executionId": "ec212d02-2348-4c3b-9529-e8391086a0bc",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508460912
+      }
+    ],
+    "4. Conversation history": [
+      {
+        "executionId": "ec212d02-2348-4c3b-9529-e8391086a0bc",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508461262
+      }
+    ],
+    "5. Checkpoint: driver complete": [
+      {
+        "executionId": "ec212d02-2348-4c3b-9529-e8391086a0bc",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508468566
+      }
+    ],
+    "6.1 Write `backend/tests/unit/test_provider_labels.py`": [
+      {
+        "executionId": "ec212d02-2348-4c3b-9529-e8391086a0bc",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508469248
+      },
+      {
+        "executionId": "3c42cddb-79ac-4430-8b3b-03540f5ea1c8",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508645798
+      }
+    ],
+    "6.2 Write property test P6.12": [
+      {
+        "executionId": "3c42cddb-79ac-4430-8b3b-03540f5ea1c8",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795508654051
+      },
+      {
+        "executionId": "d21d46c5-a477-49d6-b6a2-b6830898d302",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795510554695
+      }
+    ],
+    "6.3 Apply the owner-approved assertion update in `backend/tests/unit/test_cli.py::test_llm_out_replay_is_labelled_llm`": [
+      {
+        "executionId": "d21d46c5-a477-49d6-b6a2-b6830898d302",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795510563402
+      },
+      {
+        "executionId": "c8ef3248-9cc8-48cd-8eb8-bd675660feb5",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795521396044
+      }
+    ],
+    "6.4 Implement provider labels": [
+      {
+        "executionId": "c8ef3248-9cc8-48cd-8eb8-bd675660feb5",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795521403502
+      },
+      {
+        "executionId": "8a52e58c-0510-4c69-af7e-cd7feb8a3cbd",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795521759931
+      }
+    ],
+    "6. Provider labels": [
+      {
+        "executionId": "8a52e58c-0510-4c69-af7e-cd7feb8a3cbd",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795521760302
+      }
+    ],
+    "7.1 Add new checks to `backend/tests/test_architecture.py` (no existing check changed or removed)": [
+      {
+        "executionId": "8a52e58c-0510-4c69-af7e-cd7feb8a3cbd",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795521768418
+      },
+      {
+        "executionId": "55a09457-832d-42fb-8e79-c39c330c96e6",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795523648666
+      }
+    ],
+    "7. Architecture checks": [
+      {
+        "executionId": "55a09457-832d-42fb-8e79-c39c330c96e6",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795523649118
+      }
+    ],
+    "8.1 Write `backend/tests/unit/test_gemini_client.py` and the urllib-presence check in `backend/tests/test_architecture.py`": [
+      {
+        "executionId": "55a09457-832d-42fb-8e79-c39c330c96e6",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795523657189
+      },
+      {
+        "executionId": "29350b69-e042-41ca-ad90-d8d0db50cfa8",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795524230977
+      }
+    ],
+    "8.2 Write property test P6.7": [
+      {
+        "executionId": "29350b69-e042-41ca-ad90-d8d0db50cfa8",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795524239516
+      },
+      {
+        "executionId": "88302118-0af6-4f6d-962b-c9ce2f18fd4b",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795524444945
+      }
+    ],
+    "8.3 Write property test P6.8": [
+      {
+        "executionId": "88302118-0af6-4f6d-962b-c9ce2f18fd4b",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795524452394
+      },
+      {
+        "executionId": "300f153e-634d-4d4d-9f61-88d6e3a25c1d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795524763657
+      }
+    ],
+    "8.4 Implement `build_gemini_client` and the real client in `drivers/llm.py`": [
+      {
+        "executionId": "300f153e-634d-4d4d-9f61-88d6e3a25c1d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795524775292
+      },
+      {
+        "executionId": "61816cc8-05c8-481a-9312-4abe06f2178d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526042526
+      }
+    ],
+    "8. Real Gemini client": [
+      {
+        "executionId": "61816cc8-05c8-481a-9312-4abe06f2178d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526042868
+      }
+    ],
+    "9.1 Write `backend/tests/unit/test_gemini_cli.py`": [
+      {
+        "executionId": "61816cc8-05c8-481a-9312-4abe06f2178d",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526050815
+      },
+      {
+        "executionId": "7c21f567-d7a9-453c-9742-d3aea103eddf",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526401082
+      }
+    ],
+    "9.2 Write property test P6.9": [
+      {
+        "executionId": "7c21f567-d7a9-453c-9742-d3aea103eddf",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526408618
+      },
+      {
+        "executionId": "90edadf7-fd18-49ab-91a8-7fd76ed9b4f9",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526671993
+      }
+    ],
+    "9.3 Write property test P6.10": [
+      {
+        "executionId": "90edadf7-fd18-49ab-91a8-7fd76ed9b4f9",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526680216
+      },
+      {
+        "executionId": "68d0ede0-be0d-4b42-9d2f-2536939e80c5",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526906169
+      }
+    ],
+    "9.4 Write property test P6.11": [
+      {
+        "executionId": "68d0ede0-be0d-4b42-9d2f-2536939e80c5",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795526917199
+      },
+      {
+        "executionId": "30441c01-369f-42ba-8d17-114550661571",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527134678
+      }
+    ],
+    "9.5 Implement the `--driver gemini` path in `backend/src/telepermit/cli.py`": [
+      {
+        "executionId": "30441c01-369f-42ba-8d17-114550661571",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527143269
+      },
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527380342
+      }
+    ],
+    "9. CLI `--driver gemini`": [
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527380631
+      }
+    ],
+    "10. Checkpoint: all new paths green": [
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527381058
+      }
+    ],
+    "11.1 Run the full verification and the unchanged-files checks": [
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527389004
+      },
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527483161
+      }
+    ],
+    "11.2 Update `docs/PROGRESS.md`": [
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795527491478
+      },
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795530493491
+      }
+    ],
+    "11. Final checkpoint and progress record": [
+      {
+        "executionId": "d2c650d2-349c-4a56-8748-8d09f1e9ba89",
+        "chatSessionId": "sess_345e49eb-4196-4714-a7f1-cfb93fe4e293",
+        "timestamp": 1795530493743
+      }
+    ]
+  }
+}

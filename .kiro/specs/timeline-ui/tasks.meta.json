@@ -1,0 +1,452 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create test scaffolding and the vitest include glob": [
+      {
+        "executionId": "9d88263e-2a34-49c2-9955-36b1dd1a0b0b",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794303494550
+      },
+      {
+        "executionId": "9d88263e-2a34-49c2-9955-36b1dd1a0b0b",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794303503575
+      }
+    ],
+    "1.2 Write `src/static.test.ts` with only the `styles.backgrounds` describe block": [
+      {
+        "executionId": "9d88263e-2a34-49c2-9955-36b1dd1a0b0b",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794303512652
+      }
+    ],
+    "1.3 Write `src/styles.css`": [
+      {
+        "executionId": "7879e46f-2f51-4507-9a93-1cba3dbfdadb",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794303663043
+      }
+    ],
+    "1.4 Commit task 1": [
+      {
+        "executionId": "9bab61a2-d0e8-46cd-bab6-48e636550bc3",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794304132923
+      }
+    ],
+    "2.1 Write `src/contrast.test.ts`": [
+      {
+        "executionId": "baa609ae-0a6c-4eef-82e7-fb2f676ac9f0",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794304462376
+      }
+    ],
+    "2.2 Implement `src/contrast.ts`": [
+      {
+        "executionId": "907f9729-4cb3-44e8-9555-11590a2a1a23",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794304661039
+      }
+    ],
+    "2.3 Commit task 2": [
+      {
+        "executionId": "a80b9d50-6682-417d-8901-c12e62cb638f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794305006132
+      }
+    ],
+    "2. Contrast module (colour rules continued)": [
+      {
+        "executionId": "a80b9d50-6682-417d-8901-c12e62cb638f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794305006450
+      }
+    ],
+    "3.1 Write `src/reduce.test.ts` unit tests (T5.1)": [
+      {
+        "executionId": "a80b9d50-6682-417d-8901-c12e62cb638f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794305015364
+      },
+      {
+        "executionId": "a80b9d50-6682-417d-8901-c12e62cb638f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794305336523
+      }
+    ],
+    "3.2 Write property test for reducer prefix consistency": [
+      {
+        "executionId": "a80b9d50-6682-417d-8901-c12e62cb638f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794305346344
+      }
+    ],
+    "3.3 Implement `constants.ts`, `types.ts`, `reduce.ts` (T5.1)": [
+      {
+        "executionId": "237c9262-d3e5-4f45-938d-1c868964f834",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313157731
+      }
+    ],
+    "3.4 Commit task 3": [
+      {
+        "executionId": "7ebfe07c-35e5-4022-9915-87bd08cae9a1",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313352561
+      }
+    ],
+    "3. Types, constants and reducer (T5.1)": [
+      {
+        "executionId": "7ebfe07c-35e5-4022-9915-87bd08cae9a1",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313352718
+      }
+    ],
+    "4.1 Write `src/validate.test.ts` (T5.1)": [
+      {
+        "executionId": "5afcab9a-9085-4bd1-957d-60d0eeab84be",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313510025
+      },
+      {
+        "executionId": "5afcab9a-9085-4bd1-957d-60d0eeab84be",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313621704
+      }
+    ],
+    "4.2 Write `src/loader.test.ts` (T5.1)": [
+      {
+        "executionId": "5afcab9a-9085-4bd1-957d-60d0eeab84be",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313629902
+      },
+      {
+        "executionId": "5afcab9a-9085-4bd1-957d-60d0eeab84be",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313792852
+      }
+    ],
+    "4.3 Write property test for replay files": [
+      {
+        "executionId": "5afcab9a-9085-4bd1-957d-60d0eeab84be",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794313801351
+      }
+    ],
+    "4.4 Implement `validate.ts` and `loader.ts` (T5.1)": [
+      {
+        "executionId": "7def2e31-765f-4a03-9c7d-2e69a3d2336e",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314070569
+      }
+    ],
+    "4.5 Commit task 4": [
+      {
+        "executionId": "25bdc9e5-1be2-41e2-8738-f128c04562ae",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314318688
+      }
+    ],
+    "4. Validation, loader and replay-file properties (T5.1)": [
+      {
+        "executionId": "25bdc9e5-1be2-41e2-8738-f128c04562ae",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314318933
+      }
+    ],
+    "5.1 Write `src/playback.test.ts` unit tests (T5.2)": [
+      {
+        "executionId": "635b925e-f851-487f-bff7-3b91e53278d0",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314571875
+      },
+      {
+        "executionId": "635b925e-f851-487f-bff7-3b91e53278d0",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314702812
+      }
+    ],
+    "5.2 Write property test for playback range": [
+      {
+        "executionId": "635b925e-f851-487f-bff7-3b91e53278d0",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314711547
+      }
+    ],
+    "5.3 Implement `playback.ts` and `useReplay.ts` (T5.2)": [
+      {
+        "executionId": "36eb9394-5cda-4471-9d1f-62cb68433712",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794314821397
+      }
+    ],
+    "5.4 Commit task 5": [
+      {
+        "executionId": "f050e2fe-a3aa-4cce-9200-26a8351975ae",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315121511
+      }
+    ],
+    "5. Playback reducer and hook (T5.2)": [
+      {
+        "executionId": "f050e2fe-a3aa-4cce-9200-26a8351975ae",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315121689
+      }
+    ],
+    "6.1 Write `src/placeMap.test.ts` (T5.3)": [
+      {
+        "executionId": "a09316ad-2ae5-44dd-bd35-19d55899ea4c",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315209752
+      },
+      {
+        "executionId": "a09316ad-2ae5-44dd-bd35-19d55899ea4c",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315297957
+      }
+    ],
+    "6.2 Write `src/badge.test.ts` (T5.3)": [
+      {
+        "executionId": "a09316ad-2ae5-44dd-bd35-19d55899ea4c",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315306679
+      }
+    ],
+    "6.3 Implement `placeMap.ts`, `badge.ts`, `components/PlaceCard.tsx` (T5.3)": [
+      {
+        "executionId": "2ddf3b90-88d7-4a86-bef0-9c654693d7e2",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315464816
+      }
+    ],
+    "6.4 Commit task 6": [
+      {
+        "executionId": "23fe34f1-3a48-42fe-814e-51ed293e793f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315641922
+      }
+    ],
+    "6. Place cards, token placement and border badge (T5.3)": [
+      {
+        "executionId": "23fe34f1-3a48-42fe-814e-51ed293e793f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315642217
+      }
+    ],
+    "7.1 Write `src/meters.test.ts` unit tests (T5.4)": [
+      {
+        "executionId": "af7714cc-cbe7-4e94-9409-62efbfff7caa",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315703010
+      },
+      {
+        "executionId": "af7714cc-cbe7-4e94-9409-62efbfff7caa",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315799251
+      }
+    ],
+    "7.2 Write property test for meter percentage and over-limit flag": [
+      {
+        "executionId": "af7714cc-cbe7-4e94-9409-62efbfff7caa",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794315809638
+      }
+    ],
+    "7.3 Implement `meters.ts` and `components/Meters.tsx` (T5.4)": [
+      {
+        "executionId": "59f7014d-c23e-48a9-93ee-b0c1a7e25b4e",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316107430
+      }
+    ],
+    "7.4 Commit task 7": [
+      {
+        "executionId": "5cb64ec9-9b3f-415b-9771-58859ab8f4ed",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316333223
+      }
+    ],
+    "7. Meters (T5.4)": [
+      {
+        "executionId": "5cb64ec9-9b3f-415b-9771-58859ab8f4ed",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316333536
+      }
+    ],
+    "8.1 Write `src/permitView.test.ts` (T5.5)": [
+      {
+        "executionId": "2237ff7a-5665-4e5e-a06c-f32bf1201b37",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316399085
+      }
+    ],
+    "8.2 Implement `permitView.ts` and `components/PermitCard.tsx` (T5.5)": [
+      {
+        "executionId": "70bd9e7b-10d0-4b72-9d1d-e517a3dbfe1f",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316549409
+      }
+    ],
+    "8.3 Commit task 8": [
+      {
+        "executionId": "6c861c78-0a7e-40e6-bdca-254c2b3f678c",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316739025
+      }
+    ],
+    "8. Permit card (T5.5)": [
+      {
+        "executionId": "6c861c78-0a7e-40e6-bdca-254c2b3f678c",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316739508
+      }
+    ],
+    "9.1 Write `src/present.test.ts` (T5.6, also covers T5.8 label and note text)": [
+      {
+        "executionId": "972f64b9-d5bb-447e-99bd-6bf61bd67da6",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794316803877
+      },
+      {
+        "executionId": "6ddb306e-2e05-4351-b554-2b423be962f3",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794323453494
+      }
+    ],
+    "9.2 Implement `present.ts`, `components/Timeline.tsx`, `components/EventDetail.tsx` (T5.6)": [
+      {
+        "executionId": "7bd117bb-0d51-4857-83da-efc9c1f09727",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794323757504
+      }
+    ],
+    "9.3 Commit task 9": [
+      {
+        "executionId": "a47ed0b1-c524-401b-880d-76706e7bc862",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324141296
+      }
+    ],
+    "9. Timeline, event detail and presentation helpers (T5.6)": [
+      {
+        "executionId": "a47ed0b1-c524-401b-880d-76706e7bc862",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324141470
+      }
+    ],
+    "10.1 Write `src/turns.test.ts` unit tests (T5.7)": [
+      {
+        "executionId": "e481a2fd-eb36-4049-9329-7a56bee156cc",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324622033
+      },
+      {
+        "executionId": "e481a2fd-eb36-4049-9329-7a56bee156cc",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324764797
+      }
+    ],
+    "10.2 Write `src/pair.test.ts` (T5.7)": [
+      {
+        "executionId": "e481a2fd-eb36-4049-9329-7a56bee156cc",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324774573
+      },
+      {
+        "executionId": "e481a2fd-eb36-4049-9329-7a56bee156cc",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324894927
+      }
+    ],
+    "10.3 Write property test for compare mapping": [
+      {
+        "executionId": "e481a2fd-eb36-4049-9329-7a56bee156cc",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794324904875
+      }
+    ],
+    "10.4 Implement `turns.ts` and `pair.ts` (T5.7)": [
+      {
+        "executionId": "13187f06-6bb8-4c53-a7a2-af95f5d28ee5",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794325087161
+      }
+    ],
+    "10.5 Implement `components/ReplayPicker.tsx`, `components/CompareView.tsx`, `useMediaQuery.ts` and the run-view parts CompareView imports (T5.7)": [
+      {
+        "executionId": "449deca7-e0c0-4459-8514-9c8c4e17e6b8",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794325488423
+      }
+    ],
+    "10.6 Commit task 10": [
+      {
+        "executionId": "8cdddddf-20e8-4d2f-8075-5d8b071ccb49",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794325937595
+      }
+    ],
+    "10. Picker, pairing and compare view (T5.7)": [
+      {
+        "executionId": "8cdddddf-20e8-4d2f-8075-5d8b071ccb49",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794325937743
+      }
+    ],
+    "11.1 Implement `components/Note.tsx`, `components/ErrorState.tsx` and wire `App.tsx` (T5.8)": [
+      {
+        "executionId": "8cdddddf-20e8-4d2f-8075-5d8b071ccb49",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794326025214
+      },
+      {
+        "executionId": "f05159be-2c58-428a-85e2-250dd966b7b8",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794326320505
+      }
+    ],
+    "11.2 Commit task 11": [
+      {
+        "executionId": "f651c90b-ec71-4553-835d-a21e5819bd46",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794326641681
+      }
+    ],
+    "11. Honesty note, error state and App wiring (T5.8)": [
+      {
+        "executionId": "f651c90b-ec71-4553-835d-a21e5819bd46",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794326641911
+      }
+    ],
+    "12.1 Green check: extend `src/static.test.ts` with the source-scan guards (no red step)": [
+      {
+        "executionId": "b19f1b5c-e606-42c7-a7ca-661149d81feb",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794326760601
+      }
+    ],
+    "12.2 Commit task 12": [
+      {
+        "executionId": "3fedcddf-6771-4e69-97a6-61c4459ca654",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794327532590
+      }
+    ],
+    "12. Remaining static guards": [
+      {
+        "executionId": "3fedcddf-6771-4e69-97a6-61c4459ca654",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794327532816
+      }
+    ],
+    "13. Final checkpoint": [
+      {
+        "executionId": "ab438330-6291-4b43-a750-c2dd664de237",
+        "chatSessionId": "sess_8592d2ef-9d26-4e80-ab5b-20386c0f26a4",
+        "timestamp": 1794390843893
+      }
+    ]
+  }
+}
